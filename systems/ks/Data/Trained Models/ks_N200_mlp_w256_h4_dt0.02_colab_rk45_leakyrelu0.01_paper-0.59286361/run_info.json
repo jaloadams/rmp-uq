@@ -1,0 +1,31 @@
+{
+  "model_run_label": "leakyrelu0.01_paper-0.59286361",
+  "data_mode": "colab",
+  "method": "rk45",
+  "train_config": {
+    "n_samples": 500000,
+    "batch_size": 256,
+    "max_epochs": 500,
+    "max_tracked_epochs": null,
+    "seed": null,
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0,
+    "factor": 0.5,
+    "patience": 20,
+    "threshold": 0.0001,
+    "min_lr": 0,
+    "eps": 1e-08
+  },
+  "epochs_run": 500,
+  "theta_std_mean": 2.9374927245435253e-05,
+  "theta_std_max": 0.001310119021230879,
+  "final_lr": 9.765625e-07,
+  "best_monitored_val": 1.4792567421490894e-06,
+  "legacy_desc": "Datafile:  model:mlp; loss_fun:MSELoss(); weights:256; layers:4; lag:1; dt:0.02; epochs:500; batch_size:256;",
+  "colab_mc_desc": "Datafile:  sys_name:ks; dataset:ensemble; perturbation_application:autoregressive; model:leakyReLU; model_num:0.59286361; ensemble_num:0.40766912; ensemble:3000; dt:0.02; num_steps:1000; std_strength:5; state_std_scaling:0.01;",
+  "note": "imported from the original Colab checkpoint by MLP_KS_import_colab_model.ipynb; initial lr inferred (final lr = 1e-3 * 0.5^10); ReduceLROnPlateau, not constant LR; max_tracked_epochs, training data scheme and integrator not stored"
+}

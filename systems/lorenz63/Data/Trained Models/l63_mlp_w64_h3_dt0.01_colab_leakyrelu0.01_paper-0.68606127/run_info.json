@@ -1,0 +1,28 @@
+{
+  "model_run_label": "leakyrelu0.01_paper-0.68606127",
+  "data_mode": "colab",
+  "train_config": {
+    "batch_size": 1024,
+    "max_epochs": 500,
+    "max_tracked_epochs": null,
+    "seed": null,
+    "lr": 0.0005,
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "weight_decay": 3e-06,
+    "factor": 0.3,
+    "patience": 20,
+    "threshold": 0.001,
+    "min_lr": 1e-07,
+    "eps": 1e-08
+  },
+  "epochs_run": 500,
+  "theta_std_mean": 1.2846819030588087e-06,
+  "theta_std_max": 1.591041194548645e-05,
+  "final_lr": 1.2149999999999998e-06,
+  "best_monitored_val": 0.0008229386594110597,
+  "legacy_desc": "Datafile:  model:mlp; loss_fun:MSELoss(); weights:64; layers:3; lag:1; dt:0.01; epochs:500; batch_size:1024;",
+  "note": "imported from the original Colab checkpoint by MLP_Lorenz63_import_colab_model.ipynb; lr is inferred; max_tracked_epochs unknown (legacy default was 10)"
+}
